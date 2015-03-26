@@ -1,4 +1,4 @@
-Things that need to be fixed or things that should be considered:
+Things that need to be fixed or considered:
 
 * Change linked fonts in `_fonts.scss` to google font API urls
 
