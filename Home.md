@@ -1,3 +1,4 @@
 Welcome to the LochlanMcIntosh.com wiki!
 
-* [[Site Standards|Site Standards]]
+* [[Build Notes|Build Notes]]
+* [[Deploy Notes|Deploy Notes]]
